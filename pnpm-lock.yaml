@@ -481,7 +481,7 @@ importers:
         specifier: ^10.6.9
         version: 10.6.9(prettier@3.10.1)(react@19.3.1)
       svelte:
-        specifier: ^5.59.1
+        specifier: ^5.59.2
         version: 5.59.2(@typescript-eslint/types@8.74.0)
       typescript:
         specifier: ^6.0.3
@@ -536,7 +536,7 @@ importers:
         specifier: ^27.2.9
         version: 27.2.9(typescript@6.0.3)
       svelte:
-        specifier: ^5.59.1
+        specifier: ^5.59.2
         version: 5.59.2(@typescript-eslint/types@8.74.0)
     devDependencies:
       typescript:
@@ -607,7 +607,7 @@ importers:
         specifier: '*'
         version: link:../browser
       svelte:
-        specifier: ^5.59.1
+        specifier: ^5.59.2
         version: 5.59.2(@typescript-eslint/types@8.74.0)
     devDependencies:
       typescript:
