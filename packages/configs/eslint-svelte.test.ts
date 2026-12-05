@@ -2,21 +2,24 @@ import { EslintSvelte, type EslintSvelteOptions } from "./eslint-svelte";
 
 import { describe, expect, it } from "vitest";
 
-import { ESLint, type Linter } from "eslint";
+import { ESLint } from "eslint";
+
+/** What ESLint reports for a file: `Linter.Config` before ESLint 10.16, `ESLint.CalculatedConfig` since. */
+type CalculatedConfig = NonNullable<Awaited<ReturnType<ESLint["calculateConfigForFile"]>>>;
 
 /** Returns the config ESLint applies to `file` under the preset. */
-async function effectiveConfig(options: Partial<EslintSvelteOptions>, file: string): Promise<Linter.Config> {
+async function effectiveConfig(options: Partial<EslintSvelteOptions>, file: string): Promise<CalculatedConfig> {
   const overrideConfig = EslintSvelte({ svelte: {}, ...options });
   const eslint = new ESLint({ cwd: process.cwd(), overrideConfigFile: true, overrideConfig });
-  return (await eslint.calculateConfigForFile(file)) as Linter.Config;
+  return (await eslint.calculateConfigForFile(file)) as CalculatedConfig;
 }
 
 /** Reads a rule's severity, 0 when the config leaves it off, then its options. */
-function setting(config: Linter.Config, rule: string): unknown[] {
+function setting(config: CalculatedConfig, rule: string): unknown[] {
   return (config.rules?.[rule] as unknown[] | undefined) ?? [0];
 }
 
-function severity(config: Linter.Config, rule: string): unknown {
+function severity(config: CalculatedConfig, rule: string): unknown {
   return setting(config, rule)[0];
 }
 
