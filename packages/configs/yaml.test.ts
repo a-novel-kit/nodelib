@@ -16,7 +16,8 @@ describe("Yaml", () => {
     const result = await transform().call(
       {} as never,
       "shell:\n  home: Home\n  count_one: One item\n",
-      "/workspace/src/lib/i18n/locales/en/common.yaml"
+      "/workspace/src/lib/i18n/locales/en/common.yaml",
+      {} as never
     );
 
     expect(result).toEqual({
@@ -26,6 +27,6 @@ describe("Yaml", () => {
   });
 
   it("ignores modules outside YAML files", () => {
-    expect(transform().call({} as never, "export default {};", "/workspace/catalog.ts")).toBeUndefined();
+    expect(transform().call({} as never, "export default {};", "/workspace/catalog.ts", {} as never)).toBeUndefined();
   });
 });

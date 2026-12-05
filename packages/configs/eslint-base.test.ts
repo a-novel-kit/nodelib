@@ -4,10 +4,13 @@ import path from "node:path";
 
 import { describe, expect, it } from "vitest";
 
-import { ESLint, type Linter } from "eslint";
+import { ESLint } from "eslint";
+
+/** What ESLint reports for a file: `Linter.Config` before ESLint 10.16, `ESLint.CalculatedConfig` since. */
+type CalculatedConfig = Awaited<ReturnType<ESLint["calculateConfigForFile"]>>;
 
 /** Returns the config ESLint applies to `file` under the preset, or undefined when the preset ignores it. */
-async function effectiveConfig(options: EslintOptions, file: string): Promise<Linter.Config | undefined> {
+async function effectiveConfig(options: EslintOptions, file: string): Promise<CalculatedConfig> {
   const eslint = new ESLint({ cwd: process.cwd(), overrideConfigFile: true, overrideConfig: Eslint(options) });
   return await eslint.calculateConfigForFile(file);
 }
