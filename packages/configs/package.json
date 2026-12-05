@@ -94,7 +94,7 @@
     "globals": "^17.14.0",
     "i18next-cli": "^1.95.3",
     "i18next-cli-plugin-svelte": "^2.5.0",
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "prettier": "^3.10.1",
     "prettier-plugin-css-order": "^2.2.0",
     "prettier-plugin-packagejson": "^2.5.20 || ^3.0.0",
