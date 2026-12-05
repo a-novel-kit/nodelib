@@ -29,7 +29,7 @@ catalog:
   "@opentelemetry/instrumentation-undici": ^0.35.1
   "@opentelemetry/resources": ^3.1.1
   "@opentelemetry/sdk-trace": ^3.1.1
-  "@storybook/addon-vitest": ^10.5.8
+  "@storybook/addon-vitest": ^11.0.0
   "@sveltejs/adapter-node": ^6.0.0
   "@sveltejs/kit": ^3.0.0
   "@sveltejs/vite-plugin-svelte": ^7.3.1
