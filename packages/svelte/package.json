@@ -28,7 +28,7 @@
   },
   "peerDependencies": {
     "@a-novel-kit/nodelib-browser": "*",
-    "svelte": "^5.59.2"
+    "svelte": "^5.60.0"
   },
   "engines": {
     "node": ">=24.0.0",
