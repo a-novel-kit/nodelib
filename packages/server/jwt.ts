@@ -277,19 +277,31 @@ export function createProofSigner(options: ApiKeySignerOptions): (claims: JwtPay
 
 /**
  * createRequestTokenSigner returns a function that signs the request token of an API key for one
- * request body: a JWT of type `JWT` that names the purpose, lives five minutes (`iat`, `exp`) and
- * carries the lowercase hex SHA-256 of the body (`bodySHA256`).
+ * request: a JWT of type `JWT` that names the purpose, the one permission the request uses
+ * (`scope`, RFC 8693 §4.2), lives five minutes (`iat`, `exp`) and carries the lowercase hex
+ * SHA-256 of the body (`bodySHA256`).
  *
- * Sign the body exactly as sent: a string counts as its UTF-8 bytes, as fetch sends it.
+ * Sign the body exactly as sent: a string counts as its UTF-8 bytes, as fetch sends it. Name the
+ * permission of the route the request calls: JSON Keys' gate admits a token on the routes that
+ * require its `scope` alone, and refuses one without it.
  *
  * @throws When `privateKey` is not an Ed25519 private key in PEM. The error never quotes it.
  */
-export function createRequestTokenSigner(options: ApiKeySignerOptions): (body: string | Uint8Array) => string {
+export function createRequestTokenSigner(
+  options: ApiKeySignerOptions
+): (body: string | Uint8Array, scope?: string) => string {
   const signToken = createSigner(options, requestTokenType);
 
-  return (body) => {
+  return (body, scope) => {
     const iat = nowSeconds();
-    return signToken({ aud: options.purpose, iat, exp: iat + requestTokenLifetimeSeconds, bodySHA256: digest(body) });
+    // JSON.stringify leaves out a scope the caller does not name.
+    return signToken({
+      aud: options.purpose,
+      scope,
+      iat,
+      exp: iat + requestTokenLifetimeSeconds,
+      bodySHA256: digest(body),
+    });
   };
 }
 

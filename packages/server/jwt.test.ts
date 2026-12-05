@@ -301,6 +301,19 @@ describe("API key tokens", () => {
       });
     });
 
+    it("names the permission its request uses in `scope`", () => {
+      vi.useFakeTimers({ now, toFake: ["Date"] });
+      const signRequest = createRequestTokenSigner({ privateKey, purpose });
+
+      expect(readToken(signRequest(body, "package:publish")).payload).toEqual({
+        aud: purpose,
+        scope: "package:publish",
+        iat: seconds,
+        exp: seconds + 300,
+        bodySHA256,
+      });
+    });
+
     it("digests the bytes of the body, whichever way they come", () => {
       const signRequest = createRequestTokenSigner({ privateKey, purpose });
       const digest = (sent: string | Uint8Array) =>

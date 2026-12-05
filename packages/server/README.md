@@ -153,14 +153,17 @@ const signRequest = createRequestTokenSigner(apiKey);
 const signProof = createProofSigner(apiKey);
 
 const body = JSON.stringify({ ...document, proof: signProof({ name, version, archiveSHA256 }) });
-await fetch(url, { method: "POST", headers: { authorization: `Bearer ${signRequest(body)}` }, body });
+const authorization = `Bearer ${signRequest(body, "package:publish")}`;
+await fetch(url, { method: "POST", headers: { authorization }, body });
 ```
 
 Both are JWTs signed with Ed25519, under the `EdDSA` label. `aud` names the purpose and `iat` the
-time of signing. A request token adds a life of five minutes (`exp`) and the lowercase hex SHA-256 of
-the body (`bodySHA256`). Sign the body exactly as it is sent: a string counts as its UTF-8 bytes, as
-`fetch` sends it. A proof's `typ` is `proof+jwt` and a request token's is `JWT`, so neither passes
-for the other.
+time of signing. A request token adds a life of five minutes (`exp`), the lowercase hex SHA-256 of
+the body (`bodySHA256`), and the one permission its request uses (`scope`, RFC 8693 §4.2). Sign the
+body exactly as it is sent: a string counts as its UTF-8 bytes, as `fetch` sends it. Name the
+permission of the route the request calls: JSON Keys' gate admits a token on the routes that require
+its `scope` alone, and refuses one without it. A proof's `typ` is `proof+jwt` and a request token's
+is `JWT`, so neither passes for the other.
 
 Every token names its key in `kid`, so a verifier can find the public key. A system API key goes by
 the JWK thumbprint of its public key (RFC 7638), which a signer derives from the private key, and
