@@ -15,10 +15,6 @@ The shared Node.js/TypeScript packages the A-Novel frontends and tooling reuse.
 
 ![Coverage graph](https://codecov.io/gh/a-novel-kit/nodelib/graphs/sunburst.svg)
 
-## What this is
-
-`nodelib` holds the glue the A-Novel frontends and JS/TS tooling share, so no repository copies it from another. It is the JS/TS counterpart of [`golib`](https://github.com/a-novel-kit/golib). The pnpm workspace publishes small, focused packages under the `@a-novel-kit/` scope.
-
 ## Installation
 
 The packages live on GitHub Packages. GitHub asks for a Personal Access Token with the `read:packages` scope, even for public packages ([details](https://github.com/orgs/community/discussions/23386#discussioncomment-3240193)). Point the `@a-novel-kit` scope at the registry in an `.npmrc` at your project root:
