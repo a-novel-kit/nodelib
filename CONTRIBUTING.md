@@ -1,6 +1,8 @@
 # Contributing to nodelib
 
-This guide covers what is specific to `nodelib`. The [developer guide](https://a-novel-kit.github.io/stack/) sets up the platform. The [library taxonomy](https://github.com/a-novel-kit/.github/blob/master/docs/taxonomy.md#libraries) defines what a library is, and when a package graduates to its own repository.
+`nodelib` holds the glue the A-Novel frontends and JS/TS tooling share, so no repository copies it from another. It is the JS/TS counterpart of [`golib`](https://github.com/a-novel-kit/golib). The pnpm workspace publishes small, focused packages under the `@a-novel-kit/` scope.
+
+Set up your machine with the [developer guide](https://a-novel-kit.github.io/stack/), and read the [README](./README.md) first for the package catalog. [Libraries](https://a-novel-kit.github.io/stack/architecture/#libraries) defines what a library is, and when a package graduates to its own repository. The practice every browser codebase follows lives in [Frontend](https://a-novel-kit.github.io/stack/practices/frontend), [Svelte](https://a-novel-kit.github.io/stack/practices/svelte) and [Frontend tests](https://a-novel-kit.github.io/stack/practices/frontend-tests).
 
 ## Repo layout
 
@@ -29,7 +31,7 @@ CI runs `pnpm lint:ci` and `pnpm test:ci`, which build the packages they read fi
 
 ## Publishing
 
-The packages share one version and release together to GitHub Packages. Cut a release from **Actions → release**; a `dry_run` shows the version it would cut. The workflow sizes the release from the commit history, bumps the version and tags the commit, and the tag publishes the packages. The protected `release` environment decides who can cut a release.
+The packages share one version and release together to GitHub Packages: the release tag publishes every package. [Releases](https://a-novel-kit.github.io/stack/process/releases) explains how a release is cut and who approves it.
 
 ## The bar for additions
 
@@ -37,7 +39,7 @@ The packages share one version and release together to GitHub Packages. Cut a re
 
 - Does a well-maintained library already do it? Use that library, without a wrapper here.
 - Does only one project need it? Keep it there until a second one does.
-- Has a package grown a broad API of its own? It then [graduates](https://github.com/a-novel-kit/.github/blob/master/docs/taxonomy.md#libraries) into its own repository, with the obligations of a standalone public package.
+- Has a package grown a broad API of its own? It then [graduates](https://a-novel-kit.github.io/stack/architecture/#libraries) into its own repository, with the obligations of a standalone public package.
 
 A good fit is a small, dependency-light helper that several projects share and nothing upstream covers cleanly.
 
