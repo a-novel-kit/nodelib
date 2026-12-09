@@ -3,7 +3,7 @@
 The shared Node.js/TypeScript packages the A-Novel frontends and tooling reuse.
 
 [![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/agorastoryverse)](https://twitter.com/agorastoryverse)
-[![Discord](https://img.shields.io/discord/1315240114691248138?logo=discord)](https://discord.gg/rp4Qr8cA)
+[![Fluxer](https://img.shields.io/badge/Fluxer-Agora-blue?logo=fluxer)](https://fluxer.gg/zrf7UIAg)
 
 <hr />
 
@@ -14,10 +14,6 @@ The shared Node.js/TypeScript packages the A-Novel frontends and tooling reuse.
 [![codecov](https://codecov.io/gh/a-novel-kit/nodelib/graph/badge.svg)](https://codecov.io/gh/a-novel-kit/nodelib)
 
 ![Coverage graph](https://codecov.io/gh/a-novel-kit/nodelib/graphs/sunburst.svg)
-
-## What this is
-
-`nodelib` holds the glue the A-Novel frontends and JS/TS tooling share, so no repository copies it from another. It is the JS/TS counterpart of [`golib`](https://github.com/a-novel-kit/golib). The pnpm workspace publishes small, focused packages under the `@a-novel-kit/` scope.
 
 ## Installation
 
