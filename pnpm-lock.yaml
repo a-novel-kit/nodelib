@@ -262,11 +262,11 @@ catalogs:
       specifier: ^17.0.0
       version: 17.15.0
     i18next:
-      specifier: 27.2.11
-      version: 27.2.11
+      specifier: 27.2.12
+      version: 27.2.12
     i18next-cli:
-      specifier: 1.97.0
-      version: 1.97.0
+      specifier: 1.98.0
+      version: 1.98.0
     i18next-cli-plugin-svelte:
       specifier: 2.5.0
       version: 2.5.0
@@ -369,13 +369,13 @@ importers:
         version: 17.15.0
       i18next:
         specifier: 'catalog:'
-        version: 27.2.11(typescript@6.0.3)
+        version: 27.2.12(typescript@6.0.3)
       i18next-cli:
         specifier: 'catalog:'
-        version: 1.97.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3)
+        version: 1.98.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3)
       i18next-cli-plugin-svelte:
         specifier: 'catalog:'
-        version: 2.5.0(estree-walker@3.0.3)(i18next-cli@1.97.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3))(svelte@5.60.2(@typescript-eslint/types@8.75.0))
+        version: 2.5.0(estree-walker@3.0.3)(i18next-cli@1.98.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3))(svelte@5.60.2(@typescript-eslint/types@8.75.0))
       jiti:
         specifier: 'catalog:'
         version: 2.7.0
@@ -456,7 +456,7 @@ importers:
         specifier: ^10.2.0
         version: 10.2.0(eslint@10.17.0(jiti@2.7.0))
       eslint-plugin-storybook:
-        specifier: ^11.0.4
+        specifier: ^11.0.5
         version: 11.0.5(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       eslint-plugin-svelte:
         specifier: ^3.24.1
@@ -480,7 +480,7 @@ importers:
         specifier: ^4.2.0
         version: 4.2.0(prettier@3.10.2)(svelte@5.60.2(@typescript-eslint/types@8.75.0))
       storybook:
-        specifier: ^11.0.4
+        specifier: ^11.0.5
         version: 11.0.5(prettier@3.10.2)(react@19.3.1)
       svelte:
         specifier: ^5.60.2
@@ -515,10 +515,10 @@ importers:
         version: 3.0.3
       i18next-cli:
         specifier: 'catalog:'
-        version: 1.97.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3)
+        version: 1.98.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3)
       i18next-cli-plugin-svelte:
         specifier: 'catalog:'
-        version: 2.5.0(estree-walker@3.0.3)(i18next-cli@1.97.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3))(svelte@5.60.2(@typescript-eslint/types@8.75.0))
+        version: 2.5.0(estree-walker@3.0.3)(i18next-cli@1.98.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3))(svelte@5.60.2(@typescript-eslint/types@8.75.0))
       jiti:
         specifier: 'catalog:'
         version: 2.7.0
@@ -535,8 +535,8 @@ importers:
   packages/i18n:
     dependencies:
       i18next:
-        specifier: ^27.2.11
-        version: 27.2.11(typescript@6.0.3)
+        specifier: ^27.2.12
+        version: 27.2.12(typescript@6.0.3)
       svelte:
         specifier: ^5.60.2
         version: 5.60.2(@typescript-eslint/types@8.75.0)
@@ -2230,8 +2230,8 @@ packages:
       i18next-cli: ^1.51.6
       svelte: ^5.53.11
 
-  i18next-cli@1.97.0:
-    resolution: {integrity: sha512-4QFrg+94Zah1Ve5+ZyQzpXtUb0Nh8LcA6Q1wiamCH7rDg9Wrn3aD5ZOTMCmn5rerV1x8S9TpKyJlX+b6Rz3gLw==}
+  i18next-cli@1.98.0:
+    resolution: {integrity: sha512-+1qamdLaBFU6VNz3goKHuQpxle8JtkzhibpfJKhrWIG+eAUSjvoaLpQzl/E1yRz56RsrXItiVz+Dh6JMnMgwMw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -2239,17 +2239,8 @@ packages:
     resolution: {integrity: sha512-1SwWSlbgpMx/AyWYJvPrg2ns1CzXsaM0olmqfDSm2fIzwbChdkxeaiAXw0xhdNPuo/v8nuwxVTLfpf8NxrdlNw==}
     hasBin: true
 
-  i18next@27.2.11:
-    resolution: {integrity: sha512-eVp93JFGHkDvTGnshSzDC+R3Vj1xx4F1Zj8q18CDbt9jeh/chIpKMTQ9Ho8oQTs0gJfJRkQtySk/eUVD2PsooQ==}
-    engines: {node: '>=22'}
-    peerDependencies:
-      typescript: ^5 || ^6 || ^7
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-
-  i18next@27.2.2:
-    resolution: {integrity: sha512-1/AJgz/bpE/YL6tqekQlZAzDhkmrUBbgU8+Xon/Lwv6c5WdYuyFZ9mb86OVfR2C2XujUDT7Rz23Ydaq4l981lA==}
+  i18next@27.2.12:
+    resolution: {integrity: sha512-4jpNA4vesbGXIvhT4Y6DjdjhrqLFGIzFdFbg5KiOtkFk33dHRcllrfb5bJHLSK2ZSOFIhfqAYZtBZJ2MaEQrnw==}
     engines: {node: '>=22'}
     peerDependencies:
       typescript: ^5 || ^6 || ^7
@@ -4407,14 +4398,14 @@ snapshots:
 
   html-parse-stringify@4.0.1: {}
 
-  i18next-cli-plugin-svelte@2.5.0(estree-walker@3.0.3)(i18next-cli@1.97.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3))(svelte@5.60.2(@typescript-eslint/types@8.75.0)):
+  i18next-cli-plugin-svelte@2.5.0(estree-walker@3.0.3)(i18next-cli@1.98.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3))(svelte@5.60.2(@typescript-eslint/types@8.75.0)):
     dependencies:
       estree-walker: 3.0.3
-      i18next-cli: 1.97.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3)
+      i18next-cli: 1.98.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3)
       recast: 0.23.21
       svelte: 5.60.2(@typescript-eslint/types@8.75.0)
 
-  i18next-cli@1.97.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3):
+  i18next-cli@1.98.0(@types/node@26.6.12)(react@19.3.1)(typescript@6.0.3):
     dependencies:
       '@croct/json5-parser': 0.2.2
       '@formatjs/icu-messageformat-parser': 3.5.23
@@ -4427,7 +4418,7 @@ snapshots:
       commander: 15.1.0
       glob: 14.0.6
       html-parse-stringify: 4.0.1
-      i18next: 27.2.2(typescript@6.0.3)
+      i18next: 27.2.12(typescript@6.0.3)
       i18next-resources-for-ts: 2.1.2
       jiti: 2.7.0
       jsonc-parser: 3.3.1
@@ -4435,7 +4426,7 @@ snapshots:
       messageformat: 4.1.0
       minimatch: 11.0.13
       nano-spawn: 3.0.0
-      react-i18next: 18.0.3(i18next@27.2.2(typescript@6.0.3))(react@19.3.1)(typescript@6.0.3)
+      react-i18next: 18.0.3(i18next@27.2.12(typescript@6.0.3))(react@19.3.1)(typescript@6.0.3)
       yaml: 2.9.1
       yocto-spinner: 1.2.2
     transitivePeerDependencies:
@@ -4454,11 +4445,7 @@ snapshots:
     transitivePeerDependencies:
       - '@swc/helpers'
 
-  i18next@27.2.11(typescript@6.0.3):
-    optionalDependencies:
-      typescript: 6.0.3
-
-  i18next@27.2.2(typescript@6.0.3):
+  i18next@27.2.12(typescript@6.0.3):
     optionalDependencies:
       typescript: 6.0.3
 
@@ -4838,10 +4825,10 @@ snapshots:
       discontinuous-range: 1.0.0
       ret: 0.1.15
 
-  react-i18next@18.0.3(i18next@27.2.2(typescript@6.0.3))(react@19.3.1)(typescript@6.0.3):
+  react-i18next@18.0.3(i18next@27.2.12(typescript@6.0.3))(react@19.3.1)(typescript@6.0.3):
     dependencies:
       html-parse-stringify: 4.0.1
-      i18next: 27.2.2(typescript@6.0.3)
+      i18next: 27.2.12(typescript@6.0.3)
       react: 19.3.1
     optionalDependencies:
       typescript: 6.0.3
