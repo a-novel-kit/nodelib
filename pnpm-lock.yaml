@@ -456,7 +456,7 @@ importers:
         specifier: ^10.2.0
         version: 10.2.0(eslint@10.16.0(jiti@2.7.0))
       eslint-plugin-storybook:
-        specifier: ^11.0.3
+        specifier: ^11.0.4
         version: 11.0.4(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
       eslint-plugin-svelte:
         specifier: ^3.24.1
@@ -480,7 +480,7 @@ importers:
         specifier: ^4.2.0
         version: 4.2.0(prettier@3.10.2)(svelte@5.60.2(@typescript-eslint/types@8.75.0))
       storybook:
-        specifier: ^11.0.3
+        specifier: ^11.0.4
         version: 11.0.4(prettier@3.10.2)(react@19.3.1)
       svelte:
         specifier: ^5.60.2
