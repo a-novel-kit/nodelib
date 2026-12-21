@@ -31,7 +31,7 @@
     "vitest": "catalog:"
   },
   "peerDependencies": {
-    "i18next": "^27.2.14",
+    "i18next": "^27.2.15",
     "svelte": "^5.61.1"
   },
   "peerDependenciesMeta": {
