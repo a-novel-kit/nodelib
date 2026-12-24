@@ -462,7 +462,7 @@ importers:
         specifier: ^3.24.1
         version: 3.24.1(eslint@10.17.0(jiti@2.7.0))(svelte@5.63.0(@typescript-eslint/types@8.77.0))
       globals:
-        specifier: ^17.15.0
+        specifier: ^17.15.1
         version: 17.15.1
       prettier:
         specifier: ^3.10.3
@@ -489,7 +489,7 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
       typescript-eslint:
-        specifier: ^8.76.0
+        specifier: ^8.77.0
         version: 8.77.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       yaml:
         specifier: 'catalog:'
