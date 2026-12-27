@@ -21,7 +21,7 @@
     "LICENSE"
   ],
   "dependencies": {
-    "@cfworker/json-schema": "4.1.9"
+    "@cfworker/json-schema": "4.2.0"
   },
   "devDependencies": {
     "typescript": "catalog:",
